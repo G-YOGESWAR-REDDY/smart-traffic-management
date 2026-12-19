@@ -132,8 +132,8 @@ smart-city-traffic-management/
 Clone the repository
 
 ```bash
-git clone https://github.com/tdizhere/smart-city-traffic-management.git
-cd smart-city-traffic-management
+git clone https://github.com/G-YOGESWAR-REDDY/smart-traffic-management-main.git
+cd smart-traffic-management-main
 ```
 
 Create a virtual environment
